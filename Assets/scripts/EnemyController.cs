@@ -19,17 +19,16 @@ void Start()
 
 void Update()
     {
-transform.Translate(
-    Vector3.left*moveSpeed*Time.deltaTime
-    );
+        transform.Translate(
+        Vector3.left*moveSpeed*Time.deltaTime
+         );
 
-    Vector3 targetPosition =new Vector3(
-        transform.position.x,
-        targetY,
+        Vector3 targetPosition =new Vector3(
+        transform.position.x,targetY,
         transform.position.z
         );
 
-    transform.position=Vector3.MoveTowards(
+        transform.position=Vector3.MoveTowards(
         transform.position,
         targetPosition,
         moveSpeed*Time.deltaTime
